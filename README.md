@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=18&duration=3000&pause=1200&color=8B8B8B&center=true&vCenter=true&width=460&lines=larping;DM+%C2%B7+for+%C2%B7+questions;come+say+hi+%E2%86%93" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=18&duration=3000&pause=1200&color=8B8B8B&center=true&vCenter=true&width=460&lines=larping;DM+%C2%B7+for+%C2%B7+questions;follow+me+:)+%E2%86%93" />
 </p>
 
 <!-- ───────────── SOCIALS ───────────── -->
