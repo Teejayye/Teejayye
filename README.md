@@ -1,36 +1,48 @@
-# 💫 About Me:
-Larping
+<!-- ───────────── HEADER ───────────── -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:4a4a4a&height=170&section=header&text=Teejay&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=fadeIn" width="100%" />
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=18&duration=3000&pause=1200&color=8B8B8B&center=true&vCenter=true&width=460&lines=larping;editing+%C2%B7+coding+%C2%B7+gaming;come+say+hi+%E2%86%93" />
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Tjvk1802) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/t-j-van-knapen) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@Teejay.yeh) 
+<!-- ───────────── SOCIALS ───────────── -->
+<p align="center">
+  <a href="https://instagram.com/tjvk1802"><img src="https://img.shields.io/badge/Instagram-@tjvk1802-0d0d0d?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d0d0d" /></a>
+  <a href="https://tiktok.com/@teejay.yeh"><img src="https://img.shields.io/badge/TikTok-@teejay.yeh-0d0d0d?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=0d0d0d" /></a>
+  <br/>
+  <a href="https://linkedin.com/in/t-j-van-knapen-ab9407380"><img src="https://img.shields.io/badge/LinkedIn-T.J.%20van%20Knapen-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0d0d" /></a>
+  <a href="https://discord.com/users/YOUR_DISCORD_USER_ID"><img src="https://img.shields.io/badge/Discord-YOUR_USERNAME-0d0d0d?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d0d0d" /></a>
+</p>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Teejayye&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Teejayye&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Teejayye&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Teejayye&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<!-- ───────────── TOOLS ───────────── -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,py,nodejs,ae,pr,ps&perline=6" height="36" />
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=Teejayye&icon=0&color=0)](https://visitcount.itsvg.in)
+<br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- ───────────── STATS (tucked away) ───────────── -->
+<details align="center">
+  <summary><sub>📊 stats</sub></summary>
+  <br/>
+  <p align="center">
+    <img height="130" src="https://github-readme-stats.shion.dev/api?username=Teejayye&theme=transparent&hide_border=true&hide_title=true&title_color=8b8b8b&text_color=8b8b8b&icon_color=8b8b8b&show_icons=true" />
+    <img height="130" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Teejayye&theme=transparent&hide_border=true&hide_title=true&text_color=8b8b8b&layout=compact" />
+  </p>
+  <p align="center">
+    <img height="130" src="https://streak-stats.demolab.com/?user=Teejayye&hide_border=true&background=00000000&ring=8B8B8B&fire=8B8B8B&currStreakLabel=8B8B8B&sideLabels=8B8B8B&currStreakNum=8B8B8B&sideNums=8B8B8B&dates=8B8B8B&stroke=8B8B8B" />
+  </p>
+</details>
 
-<!--
-**Teejayye/Teejayye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ───────────── FOOTER ───────────── -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Teejayye&color=lightgrey&style=flat-square&label=visitors" />
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a4a4a,100:0d0d0d&height=90&section=footer" width="100%" />
+</p>
