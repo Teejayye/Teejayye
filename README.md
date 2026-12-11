@@ -13,7 +13,7 @@
   <a href="https://tiktok.com/@teejay.yeh"><img src="https://img.shields.io/badge/TikTok-@teejay.yeh-0d0d0d?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=0d0d0d" /></a>
   <br/>
   <a href="https://linkedin.com/in/t-j-van-knapen-ab9407380"><img src="https://img.shields.io/badge/LinkedIn-T.J.%20van%20Knapen-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0d0d" /></a>
-  <a href="https://discord.com/users/YOUR_DISCORD_USER_ID"><img src="https://img.shields.io/badge/Discord-YOUR_USERNAME-0d0d0d?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d0d0d" /></a>
+  <a href="https://discord.com/users/1075793159432450150"><img src="https://img.shields.io/badge/Discord-tjvk1802-0d0d0d?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d0d0d" /></a>
 </p>
 
 <br/>
